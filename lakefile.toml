@@ -1,0 +1,10 @@
+[project]
+name = "doubao-nobel-cftr-cystic-fibrosis-modulator-channel-skill"
+version = "0.1.0"
+defaultTargets = ["NobelDaily"]
+
+[lean]
+defaultTargets = ["NobelDaily"]
+
+[[lean_lib]]
+name = "NobelDaily"
